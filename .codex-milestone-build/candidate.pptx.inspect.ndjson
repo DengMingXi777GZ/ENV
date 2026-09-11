@@ -1,0 +1,10 @@
+{"kind":"deck","id":"pr/2qxtzs","name":"Deck"}
+{"kind":"layout","layoutId":"c72274aa-f328-4af9-b0f8-dce12d34051f","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"91112aa6-f2bc-489a-ae22-2de746b51313","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/2os9wk","slide":1,"title":"执行侧安全底座：六个月里程碑","textShapes":4}
+{"kind":"textbox","id":"sh/pkzit4nq","slide":1,"name":"slide-title","text":"执行侧安全底座：六个月里程碑","textPreview":"执行侧安全底座：六个月里程碑","textChars":14,"textLines":1,"bbox":[60,42,1160,60]}
+{"kind":"textbox","id":"sh/2hojyp4f","slide":1,"name":"objective","text":"第 3 月形成最小可用版本，第 6 月完成小范围试点交付","textPreview":"第 3 月形成最小可用版本，第 6 月完成小范围试点交付","textChars":28,"textLines":1,"bbox":[60,115,1160,36]}
+{"kind":"textbox","id":"sh/cnq14zmh","slide":1,"name":"scope","text":"首版范围：固定 Python 环境，最多 3 个任务同时运行，其余排队","textPreview":"首版范围：固定 Python 环境，最多 3 个任务同时运行，其余排队","textChars":35,"textLines":1,"bbox":[60,606,1160,30]}
+{"kind":"textbox","id":"sh/xoz2x4n2","slide":1,"name":"staffing","text":"投入假设：1 名主开发，基础设施同事协助；账号、机器和存储条件在第 1 月确认","textPreview":"投入假设：1 名主开发，基础设施同事协助；账号、机器和存储条件在第 1 月确认","textChars":39,"textLines":1,"bbox":[60,648,1160,27]}
+{"kind":"table","id":"tb/udozqxwr","slide":1,"name":"","rows":7,"cols":3,"preview":"时间 | 阶段目标 | 月底达到的程度","bbox":[60,183,1160,392]}
+{"kind":"notes","id":"nt/2os9wk","slide":1,"text":"依据：/home/user/Code/Python/trans/执行侧安全底座-六个月里程碑-MVP保守版.md，第 3–6 节。\n本页为计划目标，月份自正式投入起算。第 3 月验收身份授权、任务闭环、文件及执行隔离、网络与资源限额、终止清理、日志和最小恢复能力。第 4 月完善环境复用与持续使用。第 5 月关键问题解决后再扩大试点。第 6 月仅交付 5–10 名指定用户的试点范围，未承诺高可用、GPU、通用浏览器或任意软件环境。固定并发上限 3 个，超额排队。"}

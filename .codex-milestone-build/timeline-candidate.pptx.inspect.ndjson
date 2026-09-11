@@ -1,0 +1,44 @@
+{"kind":"deck","id":"pr/iwctza","name":"Deck"}
+{"kind":"layout","layoutId":"e462782f-d33c-4090-bd9d-fccd1855cb64","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"82a8769c-e742-4f88-b1c5-7f315ea2d58a","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/a2bzpb","slide":1,"title":"执行侧安全底座：六个月里程碑","textShapes":32}
+{"kind":"textbox","id":"sh/d4jqpcbe","slide":1,"name":"slide-title","text":"执行侧安全底座：六个月里程碑","textPreview":"执行侧安全底座：六个月里程碑","textChars":14,"textLines":1,"bbox":[60,42,1160,60]}
+{"kind":"textbox","id":"sh/q1s7uxsn","slide":1,"name":"objective","text":"第 3 月形成最小可用版本，第 6 月完成小范围试点交付","textPreview":"第 3 月形成最小可用版本，第 6 月完成小范围试点交付","textChars":28,"textLines":1,"bbox":[60,115,1160,36]}
+{"kind":"shape","id":"sh/b218n2t8","slide":1,"name":"timeline-rail","bbox":[140,318,1000,0]}
+{"kind":"textbox","id":"sh/4zapsnah","slide":1,"name":"month-1","text":"第 1 月","textPreview":"第 1 月","textChars":5,"textLines":1,"bbox":[50,254,180,38]}
+{"kind":"shape","id":"sh/p0jqlsb2","slide":1,"name":"milestone-1","bbox":[131,309,18,18]}
+{"kind":"textbox","id":"sh/2x87qxsr","slide":1,"name":"stage-1","text":"确认基础能力","textPreview":"确认基础能力","textChars":6,"textLines":1,"bbox":[46,355,188,38]}
+{"kind":"textbox","id":"sh/3yhojitc","slide":1,"name":"detail-1-1","text":"上传、计算、下载","textPreview":"上传、计算、下载","textChars":8,"textLines":1,"bbox":[46,412,188,30]}
+{"kind":"textbox","id":"sh/gvqponul","slide":1,"name":"detail-1-2","text":"及权限测试通过","textPreview":"及权限测试通过","textChars":7,"textLines":1,"bbox":[46,444,188,30]}
+{"kind":"textbox","id":"sh/hwz6hsb6","slide":1,"name":"month-2","text":"第 2 月","textPreview":"第 2 月","textChars":5,"textLines":1,"bbox":[250,254,180,38]}
+{"kind":"shape","id":"sh/hgb2lwfa","slide":1,"name":"milestone-2","bbox":[331,309,18,18]}
+{"kind":"textbox","id":"sh/gv2lsrep","slide":1,"name":"stage-2","text":"提供账号服务","textPreview":"提供账号服务","textChars":6,"textLines":1,"bbox":[246,355,188,38]}
+{"kind":"textbox","id":"sh/futkjmx4","slide":1,"name":"detail-2-1","text":"两人独立登录","textPreview":"两人独立登录","textChars":6,"textLines":1,"bbox":[246,412,188,30]}
+{"kind":"textbox","id":"sh/ut03q1wj","slide":1,"name":"detail-2-2","text":"文件和任务隔离","textPreview":"文件和任务隔离","textChars":7,"textLines":1,"bbox":[246,444,188,30]}
+{"kind":"textbox","id":"sh/tsr2hwfy","slide":1,"name":"month-3","text":"第 3 月","textPreview":"第 3 月","textChars":5,"textLines":1,"bbox":[450,254,180,38]}
+{"kind":"shape","id":"sh/srilored","slide":1,"name":"milestone-3","bbox":[528,306,24,24]}
+{"kind":"textbox","id":"sh/7q9kfmx8","slide":1,"name":"stage-3","text":"最小可用版本","textPreview":"最小可用版本","textChars":6,"textLines":1,"bbox":[446,355,188,38]}
+{"kind":"textbox","id":"sh/6p0jmhwn","slide":1,"name":"detail-3-1","text":"接入 Agent","textPreview":"接入 Agent","textChars":8,"textLines":1,"bbox":[446,412,188,30]}
+{"kind":"textbox","id":"sh/5or2dcf2","slide":1,"name":"detail-3-2","text":"限制权限与资源","textPreview":"限制权限与资源","textChars":7,"textLines":1,"bbox":[446,444,188,30]}
+{"kind":"textbox","id":"sh/kni1k7eh","slide":1,"name":"detail-3-3","text":"异常任务可终止","textPreview":"异常任务可终止","textChars":7,"textLines":1,"bbox":[446,476,188,30]}
+{"kind":"textbox","id":"sh/wjmtgbqp","slide":1,"name":"month-4","text":"第 4 月","textPreview":"第 4 月","textChars":5,"textLines":1,"bbox":[650,254,180,38]}
+{"kind":"shape","id":"sh/xkvupgru","slide":1,"name":"milestone-4","bbox":[731,309,18,18]}
+{"kind":"textbox","id":"sh/ah4be18j","slide":1,"name":"stage-4","text":"支持持续使用","textPreview":"支持持续使用","textChars":6,"textLines":1,"bbox":[646,355,188,38]}
+{"kind":"textbox","id":"sh/vidcn694","slide":1,"name":"detail-4-1","text":"文件跨任务保留","textPreview":"文件跨任务保留","textChars":7,"textLines":1,"bbox":[646,412,188,30]}
+{"kind":"textbox","id":"sh/8fmtcbqd","slide":1,"name":"detail-4-2","text":"任务排队","textPreview":"任务排队","textChars":4,"textLines":1,"bbox":[646,444,188,30]}
+{"kind":"textbox","id":"sh/9gvulwry","slide":1,"name":"detail-4-3","text":"支持备份恢复","textPreview":"支持备份恢复","textChars":6,"textLines":1,"bbox":[646,476,188,30]}
+{"kind":"textbox","id":"sh/mdkba1s7","slide":1,"name":"month-5","text":"第 5 月","textPreview":"第 5 月","textChars":5,"textLines":1,"bbox":[850,254,180,38]}
+{"kind":"shape","id":"sh/nedcj69s","slide":1,"name":"milestone-5","bbox":[931,309,18,18]}
+{"kind":"textbox","id":"sh/sb6dovqx","slide":1,"name":"stage-5","text":"小范围试用","textPreview":"小范围试用","textChars":5,"textLines":1,"bbox":[846,355,188,38]}
+{"kind":"textbox","id":"sh/tcfux0r2","slide":1,"name":"detail-5-1","text":"3–5 人试用","textPreview":"3–5 人试用","textChars":7,"textLines":1,"bbox":[846,412,188,30]}
+{"kind":"textbox","id":"sh/361wnutk","slide":1,"name":"detail-5-2","text":"5 个工作日","textPreview":"5 个工作日","textChars":6,"textLines":1,"bbox":[846,444,188,30]}
+{"kind":"textbox","id":"sh/25sfepsz","slide":1,"name":"detail-5-3","text":"修复关键问题","textPreview":"修复关键问题","textChars":6,"textLines":1,"bbox":[846,476,188,30]}
+{"kind":"textbox","id":"sh/p8jep4ba","slide":1,"name":"month-6","text":"第 6 月","textPreview":"第 6 月","textChars":5,"textLines":1,"bbox":[1050,254,180,38]}
+{"kind":"shape","id":"sh/47axgza5","slide":1,"name":"milestone-6","bbox":[1128,306,24,24]}
+{"kind":"textbox","id":"sh/ra1wretg","slide":1,"name":"stage-6","text":"完成试点交付","textPreview":"完成试点交付","textChars":6,"textLines":1,"bbox":[1046,355,188,38]}
+{"kind":"textbox","id":"sh/q9sfi9sv","slide":1,"name":"detail-6-1","text":"5–10 人观察","textPreview":"5–10 人观察","textChars":8,"textLines":1,"bbox":[1046,412,188,30]}
+{"kind":"textbox","id":"sh/dc3et4bm","slide":1,"name":"detail-6-2","text":"10 个工作日","textPreview":"10 个工作日","textChars":7,"textLines":1,"bbox":[1046,444,188,30]}
+{"kind":"textbox","id":"sh/cbaxkza1","slide":1,"name":"detail-6-3","text":"验收与运维交接","textPreview":"验收与运维交接","textChars":7,"textLines":1,"bbox":[1046,476,188,30]}
+{"kind":"textbox","id":"sh/7ehwfatc","slide":1,"name":"scope","text":"首版范围：固定 Python 环境，最多 3 个任务同时运行，其余排队","textPreview":"首版范围：固定 Python 环境，最多 3 个任务同时运行，其余排队","textChars":35,"textLines":1,"bbox":[60,606,1160,30]}
+{"kind":"textbox","id":"sh/6d8v65sr","slide":1,"name":"staffing","text":"投入假设：1 名主开发，基础设施同事协助，账号、机器和存储条件在第 1 月确认","textPreview":"投入假设：1 名主开发，基础设施同事协助，账号、机器和存储条件在第 1 月确认","textChars":39,"textLines":1,"bbox":[60,648,1160,27]}
+{"kind":"notes","id":"nt/a2bzpb","slide":1,"text":"依据：/home/user/Code/Python/trans/执行侧安全底座-六个月里程碑-MVP保守版.md，第 3–6 节。\n本页为计划目标，月份自正式投入起算。第 1 月验证文件上传、Python 计算、结果下载及权限控制。第 3 月验收身份授权、任务闭环、文件及执行隔离、网络与资源限额、终止清理、日志和最小恢复能力。第 4 月完善持续使用能力。第 5 月连续试用 5 个工作日，关键问题解决后再扩大试点。第 6 月连续观察 10 个工作日，仅交付 5–10 名指定用户的试点范围，未承诺高可用、GPU、通用浏览器或任意软件环境。本计划不含进化与发布治理，固定并发上限 3 个，超额排队。"}
